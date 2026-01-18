@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WishMart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+
+
+</head>
+<body>
+    <header class="head">
+        <nav>
+            <!-- Left side: Logo -->
+            <div class="logo">
+                <img src="images/logo.jpg" alt="WishMart Logo">
+            </div>
+    
+            <!-- Center: Search Box -->
+            <div class="search">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="search" placeholder="Search for products...">
+                </div>
+            </div>
+    
+            <!-- Right side: Icons -->
+            <div class="icons">
+                <a href="wishlist.html" title="Wishlist" class="icon-container">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="badge" id="wishlist-badge">5</span>
+                </a>
+                <a href="#" title="Cart" class="icon-container">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="badge" id="cart-badge">3</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+    
+    
+    
+
+    <header style="width: 100%;">
+        <nav class="second-nav">
+            <!-- Left side: Categories -->
+            <div class="dropdown">
+                <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+                    <i class="fas fa-list"></i> All Categories
+                </button>
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                    <li><a class="dropdown-item" href="#">Electronics <i class="fas fa-tv"></i></a></li>
+                    <li><a class="dropdown-item" href="#">Clothing <i class="fas fa-tshirt"></i></a></li>
+                    <li><a class="dropdown-item" href="#">Home Appliances <i class="fas fa-couch"></i></a></li>
+                    <li><a class="dropdown-item" href="#">Books <i class="fas fa-book"></i></a></li>
+                    <li><a class="dropdown-item" href="#">Beauty <i class="fas fa-spa"></i></a></li>
+                </ul>
+            </div>
+    
+            <!-- Center: Brand Name -->
+            <div class="brand-name">WishMart</div>
+    
+            <!-- Right side: Icons -->
+            <div class="icons">
+                <a href="profile.html" title="Profile">
+                    <i class="fas fa-user"></i>
+                </a>
+                <a href="contact.html" title="Contact Us">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+    
+    
+    <section class="image-slider">
+        <div class="slider">
+            <div class="slides">
+                <!-- Each slide -->
+                <div class="slide">
+                    <img src="images/first banner.PNG" alt="Image 1">
+                </div>
+                <div class="slide">
+                    <img src="images/second-banner.png" alt="Image 2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-categories">
+        <h1 class="categories-title">Our Categories</h1>
+        <div class="categories-container">
+            <div class="category-card">
+                <a href="WinterCollection.html">
+                    <div class="image-container">
+                        <img src="images/winter-collection-removebg-preview.png" alt="Winter Collection">
+                    </div>
+                    <h3 class="heading-3">Winter Collection</h3>
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="MenCollection.html">
+                    <div class="image-container">
+                        <img src="images/HM-Men-2016-Spring-Summer-Look-Book-001-800x1132-removebg-preview.png" alt="Men Collection">
+                    </div>
+                    <h3 class="heading-3">Men Collection</h3>
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="WomenCollection.html">
+                    <div class="image-container">
+                        <img src="images/ralph-lauren-pre-fall-2016-lookbook-01-removebg-preview.png" alt="Women Collection">
+                    </div>
+                    <h3 class="heading-3">Women Collection</h3>
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="Kids.html">
+                    <div class="image-container">
+                        <img src="images/dress_kids-removebg-preview.png" alt="Kids">
+                    </div>
+                    <h3 class="heading-3">Kids</h3>
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="Shoes.html">
+                    <div class="image-container">
+                        <img src="images/6ec2afd3-8399-4ee7-9540-7e7c4cbc51a7-removebg-preview.png" alt="Shoes">
+                    </div>
+                    <h3 class="heading-3">Shoes</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    
+    
+    
+
+    
+    <section class="advertisement">
+        <div class="advertisement-container">
+            <div class="column">
+                <div class="glass-effect">
+                    <img src="images/adverstiging.png" alt="Advertisement Image 1" class="advertisement-image">
+                </div>
+            </div>
+            <div class="column">
+                <div class="glass-effect">
+                    <img src="images/adver-second.png" alt="Advertisement Image 2" class="advertisement-image">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <section class="new-arrivals">
+        <h1>New Arrivals</h1>
+        <div class="products">
+            <div class="product">
+                <img src="images/t-shirt (5).jpg" alt="Product 1">
+                <h3>Product Name 1</h3>
+                <p>$25.00</p>
+            </div>
+            <div class="product">
+                <img src="images/top.jpg" alt="Product 2">
+                <h3>Product Name 2</h3>
+                <p>$30.00</p>
+            </div>
+            <div class="product">
+                <img src="images/t-shirt-kids.jpg" alt="Product 3">
+                <h3>Product Name 3</h3>
+                <p>$22.00</p>
+            </div>
+            <div class="product">
+                <img src="images/sports.jpg" alt="Product 4">
+                <h3>Product Name 4</h3>
+                <p>$28.00</p>
+            </div>
+            <div class="product">
+                <img src="images/badminton.jpg" alt="Product 5">
+                <h3>Product Name 5</h3>
+                <p>$35.00</p>
+            </div>
+        </div>
+    </section>
+    
+    
+    <section class="custom-slider-section">
+        <div class="custom-slider-container">
+            <!-- Slider images -->
+            <div class="custom-slider-images">
+                <img src="images/Gray Minimalist New Collection Banner.png" alt="Slider Image 1">
+                <img src="images/Orange and White Simple Skincare Products Sale Facebook Cover.png" alt="Slider Image 2">
+                <img src="images/second-banner.png" alt="Slider Image 3">
+            </div>
+    
+            <!-- Arrows for navigation -->
+            <button class="custom-prev" onclick="moveCustomSlide(-1)">&#10094;</button>
+            <button class="custom-next" onclick="moveCustomSlide(1)">&#10095;</button>
+        </div>
+    </section>
+    
+    
+    
+
+
+    <section class="viewed-section">
+        <h1>Recently Viewed Products</h1>
+        <div class="item-grid">
+            <div class="item">
+                <img src="images/shoes.jpg" alt="Product 1">
+                <h3>Product Name 1</h3>
+                <p>$25.00</p>
+            </div>
+            <div class="item">
+                <img src="images/shoes.jpg" alt="Product 2">
+                <h3>Product Name 2</h3>
+                <p>$30.00</p>
+            </div>
+            <div class="item">
+                <img src="images/shoes.jpg" alt="Product 3">
+                <h3>Product Name 3</h3>
+                <p>$22.00</p>
+            </div>
+            <div class="item">
+                <img src="images/shoes.jpg" alt="Product 4">
+                <h3>Product Name 4</h3>
+                <p>$28.00</p>
+            </div>
+            <div class="item">
+                <img src="images/shoes.jpg" alt="Product 5">
+                <h3>Product Name 5</h3>
+                <p>$35.00</p>
+            </div>
+        </div>
+    </section>
+    
+
+    
+    
+    
+    
+    <section class="container mt-5">
+        <div class="row">
+            <!-- Discount Products Column -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h2 class="text-center">Discount Products</h2>
+                <!-- Product 1 -->
+                <div class="product-container">
+                    <span class="discount-badge">30% OFF</span>
+                    <img src="images/winter.jpg" alt="Discount Product 1" class="img-fluid">
+                    <h3 class="product-heading">Discount Product 1</h3>
+                    <p class="product-price-text">
+                        <del>$50.00</del> <span class="discounted-price">$35.00</span>
+                    </p>
+                    <div class="rating-stars">
+                        <span>&#9733;&#9733;&#9733;&#9734;&#9734;</span>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-container">
+                    <span class="discount-badge">33% OFF</span>
+                    <img src="images/t-shirt-kids.jpg" alt="Discount Product 2" class="img-fluid">
+                    <h3 class="product-heading">Discount Product 2</h3>
+                    <p class="product-price-text">
+                        <del>$45.00</del> <span class="discounted-price">$30.00</span>
+                    </p>
+                    <div class="rating-stars">
+                        <span>&#9733;&#9734;&#9734;&#9734;&#9734;</span>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- Top Rated Products Column -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h2 class="text-center">Top Rated Products</h2>
+                <!-- Product 3 -->
+                <div class="product-container">
+                    <img src="images/Shoess.jpg" alt="Top Rated Product 1" class="img-fluid">
+                    <h3 class="product-heading">Top Rated Product 1</h3>
+                    <p class="product-price-text">$25.00</p>
+                    <div class="rating-stars">
+                        <span>&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-container">
+                    <img src="images/t-shirt (5).jpg" alt="Top Rated Product 2" class="img-fluid">
+                    <h3 class="product-heading">Top Rated Product 2</h3>
+                    <p class="product-price-text">$30.00</p>
+                    <div class="rating-stars">
+                        <span>&#9733;&#9733;&#9733;&#9734;&#9734;</span>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- Popular Products Column -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h2 class="text-center">Popular Products</h2>
+                <!-- Product 5 -->
+                <div class="product-container">
+                    <img src="images/market-3.jpg" alt="Popular Product 1" class="img-fluid">
+                    <h3 class="product-heading">Popular Product 1</h3>
+                    <p class="product-price-text">$28.00</p>
+                    <div class="rating-stars">
+                        <span>&#9733;&#9733;&#9734;&#9734;&#9734;</span>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-container">
+                    <img src="images/kids.jpg" alt="Popular Product 2" class="img-fluid">
+                    <h3 class="product-heading">Popular Product 2</h3>
+                    <p class="product-price-text">$35.00</p>
+                    <div class="rating-stars">
+                        <span>&#9733;&#9733;&#9734;&#9734;&#9734;</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    
+    
+    
+
+    <section class="container mt-5">
+        <h2 class="text-center mb-4">Marketplace News</h2>
+        <div class="row">
+            <!-- News Card 1 -->
+            <div class="col-md-4 mb-4">
+                <div class="news-card">
+                    <img src="images/market-1.jpg" alt="News 1" class="img-fluid">
+                    <div class="news-content">
+                        <h4>Exciting New Features Coming to the Marketplace</h4>
+                        <p>Stay tuned for upcoming features that will make shopping easier and faster...</p>
+                        <a href="#" class="btn btn-primary">Read More</a>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- News Card 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="news-card">
+                    <img src="images/marketplace.jpg" alt="News 2" class="img-fluid">
+                    <div class="news-content">
+                        <h4>Marketplace Expands to New Countries</h4>
+                        <p>We're excited to announce that our marketplace will now be available in additional countries...</p>
+                        <a href="#" class="btn btn-primary">Read More</a>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- News Card 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="news-card">
+                    <img src="images/market-3.jpg" alt="News 3" class="img-fluid">
+                    <div class="news-content">
+                        <h4>Introducing Exclusive Marketplace Deals</h4>
+                        <p>Discover exclusive deals for a limited time only on the latest trending products...</p>
+                        <a href="#" class="btn btn-primary">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="subscribe-section">
+        <div class="subscribe-container">
+            <img src="images/blue.png" alt="Subscribe Background" class="subscribe-image">
+            <div class="subscribe-content">
+                <h2>Stay Updated!</h2>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    
+    
+
+    <footer class="footer mt-5">
+        <div class="container">
+            <div class="row">
+                <!-- Column 1: Quick Links -->
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+    
+                <!-- Column 2: Social Media Links -->
+                <div class="col-md-3">
+                    <h5>Follow Us</h5>
+                    <ul class="social-media-links">
+                        <li><a href="#" target="_blank"><i class="fab fa-facebook"></i> Facebook</a></li>
+                        <li><a href="#" target="_blank"><i class="fab fa-twitter"></i> Twitter</a></li>
+                        <li><a href="#" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+                        <li><a href="#" target="_blank"><i class="fab fa-youtube"></i> YouTube</a></li>
+                    </ul>
+                </div>
+    
+                <!-- Column 3: Contact Information -->
+                <div class="col-md-3">
+                    <h5>Contact Us</h5>
+                    <ul>
+                        <li><i class="fas fa-phone-alt"></i> +123 456 7890</li>
+                        <li><i class="fas fa-envelope"></i> support@wishmart.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 WishMart St, City, Country</li>
+                    </ul>
+                </div>
+    
+                <!-- Column 4: Newsletter Signup -->
+            </div>
+    
+            <!-- Copyright Section -->
+            <div class="row mt-4">
+                <div class="col text-center">
+                    <p>&copy; 2025 WishMart. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>    
+    
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://kit.fontawesome.com/a076d05399.js"></script>
+<script src="script.js"></script>
+</html>

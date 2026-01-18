@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - WishMart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header class="head">
+        <nav>
+            <div class="logo">
+                <img src="images/logo.jpg" alt="WishMart Logo">
+            </div>
+            <div class="search">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="search" placeholder="Search for products...">
+                </div>
+            </div>
+            <div class="icons">
+                <a href="#" title="Wishlist"><i class="fa-regular fa-heart"></i></a>
+                <a href="#" title="Cart"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Product Details Section -->
+    <div class="container my-5">
+        <div class="row">
+            <!-- Product Image -->
+            <div class="col-md-6">
+                <img src="images/puffer-jacket/puffer-6.jpg" class="img-fluid product-large-img" alt="Men Puffer Jacket for Trekking - MT50 Black">
+            </div>
+            <!-- Product Information -->
+            <div class="col-md-6">
+                <h2>Men Puffer Jacket for Trekking - MT50 Black</h2>
+                <p><strong>Price: ₹999</strong></p>
+                <p><strong>MRP: <del>₹1,699</del></strong></p>
+                
+                <!-- Product Rating -->
+                <p><strong>Rating: </strong>
+                    <span class="rating-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </span>
+                    <span>4.4 (11k reviews)</span>
+                </p>
+    
+                <p><strong>Product Description:</strong></p>
+                <p>This synthetic padded jacket is perfect for trekking, designed to keep you warm even in sub-zero temperatures. Lightweight yet insulated, it offers the perfect balance of comfort and durability for your adventures.</p>
+    
+                <!-- Size Selection -->
+                <div class="mb-3">
+                    <label for="sizeSelect" class="form-label"><strong>Select Size</strong></label>
+                    <div class="size-options">
+                        <div class="size-box" data-size="s">S</div>
+                        <div class="size-box" data-size="m">M</div>
+                        <div class="size-box" data-size="l">L</div>
+                        <div class="size-box" data-size="xl">XL</div>
+                        <div class="size-box" data-size="2xl">2XL</div>
+                        <div class="size-box" data-size="3xl">3XL</div>
+                    </div>
+                </div>
+    
+                <!-- Buttons -->
+                <a href="#" class="btn btn-primary">Add to Cart</a>
+                <a href="#" class="btn btn-outline-danger ms-2">Add to Wishlist</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Similar Products Section -->
+<div class="container my-5">
+    <h3 class="text-center similar-products-title">Similar Products</h3>
+    <div class="row similar-products-row">
+        <!-- Product 1 -->
+        <div class="col-md-3 mb-4 similar-product-item">
+            <div class="similar-product-card">
+                <img src="images/puffer-jacket/puffer-7-2.jpg" class="img-fluid" alt="Similar Product 1">
+                <p class="similar-product-title">Winter Jacket - Red</p>
+                <p><strong>₹1,299</strong></p>
+                <a href="#" class="btn btn-primary similar-product-btn">View Product</a>
+            </div>
+        </div>
+        <!-- Product 2 -->
+        <div class="col-md-3 mb-4 similar-product-item">
+            <div class="similar-product-card">
+                <img src="images/puffer-jacket/puffer-5.jpg" class="img-fluid" alt="Similar Product 2">
+                <p class="similar-product-title">Hiking Backpack</p>
+                <p><strong>₹899</strong></p>
+                <a href="#" class="btn btn-primary similar-product-btn">View Product</a>
+            </div>
+        </div>
+        <!-- Product 3 -->
+        <div class="col-md-3 mb-4 similar-product-item">
+            <div class="similar-product-card">
+                <img src="images/puffer-jacket/puffer-9.jpg" class="img-fluid" alt="Similar Product 3">
+                <p class="similar-product-title">Thermal Gloves</p>
+                <p><strong>₹499</strong></p>
+                <a href="#" class="btn btn-primary similar-product-btn">View Product</a>
+            </div>
+        </div>
+        <!-- Product 4 -->
+        <div class="col-md-3 mb-4 similar-product-item">
+            <div class="similar-product-card">
+                <img src="images/puffer-jacket/puffer-5.jpg" class="img-fluid" alt="Similar Product 4">
+                <p class="similar-product-title">Trekking Shoes</p>
+                <p><strong>₹2,199</strong></p>
+                <a href="#" class="btn btn-primary similar-product-btn">View Product</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+    
+
+    
+    
+    <!-- Footer Section -->
+    <footer class="footer mt-5">
+        <div class="container">
+            <div class="row">
+                <!-- Column 1: Quick Links -->
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+    
+                <!-- Column 2: Social Media Links -->
+                <div class="col-md-3">
+                    <h5>Follow Us</h5>
+                    <ul class="social-media-links">
+                        <li><a href="#" target="_blank"><i class="fab fa-facebook"></i> Facebook</a></li>
+                        <li><a href="#" target="_blank"><i class="fab fa-twitter"></i> Twitter</a></li>
+                        <li><a href="#" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+                        <li><a href="#" target="_blank"><i class="fab fa-youtube"></i> YouTube</a></li>
+                    </ul>
+                </div>
+    
+                <!-- Column 3: Contact Information -->
+                <div class="col-md-3">
+                    <h5>Contact Us</h5>
+                    <ul>
+                        <li><i class="fas fa-phone-alt"></i> +123 456 7890</li>
+                        <li><i class="fas fa-envelope"></i> support@wishmart.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 WishMart St, City, Country</li>
+                    </ul>
+                </div>
+            </div>
+    
+            <!-- Copyright Section -->
+            <div class="row mt-4">
+                <div class="col text-center">
+                    <p>&copy; 2025 WishMart. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

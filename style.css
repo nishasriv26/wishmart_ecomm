@@ -1,0 +1,1433 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header Styling */
+.head {
+    background-color: #C5BAFF; /* Light background */
+    border-bottom: 1px solid #ddd;
+    width: 100%;
+}
+
+/* Navigation Bar */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+    flex-wrap: wrap; /* Allow wrapping for smaller screens */
+}
+
+/* Logo */
+nav .logo img {
+    width: 150px;
+    height: auto;
+}
+
+/* Search Box */
+nav .search {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+}
+
+nav .search .search-box {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+}
+
+nav .search .search-box i {
+    position: absolute;
+    left: 10px; /* Position the icon at the left */
+    top: 50%; /* Vertically center the icon */
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: #aaa;
+}
+
+nav .search .search-box input[type="search"] {
+    width: 100%;
+    padding: 8px 15px 8px 35px; /* Left padding for icon */
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    outline: none;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+nav .search .search-box input[type="search"]:focus {
+    border-color: #007bff;
+}
+
+/* Icons */
+nav .icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+nav .icons a {
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+nav .icons a:hover {
+    color: #007bff;
+}
+
+/* Badge Styling */
+.badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: #eeaaaa; /* Bright red for visibility */
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.icon-container {
+    position: relative;
+}
+
+/* Hide badge when the count is zero */
+.badge.hidden {
+    display: none;
+}
+
+
+/* Responsive Design */
+
+/* For Tablets (768px to 1024px) */
+@media (max-width: 1024px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav .logo img {
+        width: 130px; /* Scale logo for tablets */
+    }
+
+    nav .search {
+        width: 100%; /* Full width search */
+        justify-content: center;
+    }
+
+    nav .search .search-box input[type="search"] {
+        width: 90%; /* Narrower search bar */
+    }
+
+    nav .icons a {
+        font-size: 18px; /* Adjust icon size */
+    }
+}
+
+/* For Phones (Up to 768px) */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column; /* Stack items */
+        align-items: center;
+        gap: 15px;
+    }
+
+    nav .logo img {
+        width: 120px; /* Smaller logo */
+    }
+
+    nav .search {
+        width: 100%;
+        margin: 10px 0; /* Adjust spacing */
+    }
+
+    nav .search .search-box input[type="search"] {
+        width: 90%; /* Full width search box */
+    }
+
+    nav .icons {
+        justify-content: center; /* Center icons */
+    }
+
+    nav .icons a {
+        font-size: 16px; /* Smaller icons */
+    }
+}
+
+/* For Larger Screens (Above 1200px) */
+@media (min-width: 1200px) {
+    nav {
+        max-width: 1400px; /* Wider container for large screens */
+    }
+
+    nav .search .search-box input[type="search"] {
+        max-width: 600px; /* Wider search bar */
+    }
+}
+
+
+
+/* second nav bar */
+/* Left side: Categories */
+/* Navbar Styling */
+/* Navigation Styling */
+.second-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #f8f9fa; /* Light background */
+    border-bottom: 1px solid #ddd;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Left Side: Dropdown Categories */
+.second-nav .dropdown {
+    position: relative;
+}
+
+.second-nav .dropdown button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #C5BAFF;
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.second-nav .dropdown button:hover {
+    background-color: #0056b3;
+}
+
+.second-nav .dropdown-menu {
+    background-color: #ffffff;
+    border-radius: 5px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    width: 200px;
+}
+
+.second-nav .dropdown-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 10px;
+    font-size: 14px;
+    color: #333;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.second-nav .dropdown-item:hover {
+    background-color: #007bff;
+    color: #fff;
+}
+
+
+/* Center: Brand Name */
+.second-nav .brand-name {
+    font-family: 'Dancing Script', cursive; /* Stylish cursive font */
+    font-size: 24px;
+    font-weight: bold;
+    color: #fba637;
+    text-align: center;
+}
+
+/* Right Side: Icons */
+.second-nav .icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.second-nav .icons a {
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+.second-nav .icons a:hover {
+    color: #007bff;
+}
+
+/* Responsive Design */
+
+/* Tablets (768px to 1024px) */
+@media (max-width: 1024px) {
+    .second-nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .second-nav .brand-name {
+        font-size: 20px; /* Adjust font size for smaller screens */
+    }
+
+    .second-nav .icons a {
+        font-size: 18px; /* Adjust icon size */
+    }
+}
+
+/* Phones (Up to 768px) */
+@media (max-width: 768px) {
+    .second-nav {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .second-nav .dropdown button {
+        font-size: 14px; /* Adjust button size */
+    }
+
+    .second-nav .dropdown-menu {
+        width: auto;
+        max-width: 90%; /* Ensure dropdown doesn't stretch too much */
+    }
+
+    .second-nav .icons a {
+        font-size: 16px; /* Smaller icons for smaller screens */
+    }
+}
+
+/* Large Screens (Above 1200px) */
+@media (min-width: 1200px) {
+    .second-nav {
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+}
+
+
+/* Slider */
+.image-slider {
+    width: 100%; /* Full width */
+    height: 75vh; /* 75% of the viewport height */
+    overflow: hidden;
+    position: relative;
+}
+
+.slider {
+    width: 100%;
+    display: flex;
+    height: 100%; /* Match the slider's height with the container */
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 300%; /* Adjust this based on the number of slides (number of slides * 100%) */
+}
+
+.slide {
+    width: 100%; /* Each slide takes full width of the container */
+    height: 100%; /* Match the height with the container */
+    flex-shrink: 0;
+}
+
+.slide img {
+    width: 100%; /* Full width of the container */
+    height: 100%; /* Full height of the container */
+    object-fit: cover; /* Crop the image to fit the container without stretching */
+    display: block;
+}
+
+
+
+/* Section Title */
+.categories-title {
+    text-align: center;
+    font-size: 3rem; /* Increased font size */
+    margin-bottom: 30px; /* Increased bottom margin */
+    color: #333;
+    font-weight: bold;
+}
+
+/* Categories Container */
+.categories-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px; /* Increased gap */
+    padding: 30px; /* Increased padding */
+}
+
+/* Category Card */
+.category-card {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Image Container (Ensures consistent sizing and alignment) */
+.image-container {
+    width: 200px;
+    height: 200px;
+    background-color: #f3effb; /* Light purple background */
+    border-radius: 50%; /* Circular shape */
+    display: flex;
+    justify-content: center; /* Center content horizontally */
+    align-items: center; /* Center content vertically */
+    overflow: hidden; /* Prevent images from overflowing */
+}
+
+/* Category Images */
+.image-container img {
+    width: 100%; /* Automatically scale within container */
+    height: 100%; /* Automatically scale within container */
+    object-fit: cover; /* Crop the image to fit perfectly */
+    transition: transform 0.3s ease; /* Smooth transition on hover */
+}
+
+/* Hover effect for image */
+.image-container img:hover {
+    transform: scale(1.1); /* Image will grow slightly on hover */
+}
+
+/* Category Titles */
+.category-card .heading-3 {
+    font-size: 1.5rem; /* Larger text */
+    color: #000; /* Black text */
+    margin-top: 15px; /* Add space between the circle and the title */
+    font-weight: bold;
+    text-decoration: none; /* Remove underline */
+    transition: color 0.3s ease;
+}
+
+/* Remove underline from <a> tags */
+.category-card a {
+    text-decoration: none; /* Remove underline from links */
+}
+
+/* Responsive Design */
+
+/* Phones (Small devices: max-width 480px) */
+@media (max-width: 480px) {
+    .categories-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image-container {
+        width: 150px;
+        height: 150px;
+    }
+
+    .heading-3 {
+        font-size: 1.2rem;
+    }
+}
+
+/* Tablets (Medium devices: max-width 768px) */
+@media (max-width: 768px) {
+    .categories-container {
+        flex-wrap: wrap;
+        gap: 30px; /* Larger gap */
+    }
+
+    .image-container {
+        width: 180px;
+        height: 180px;
+    }
+
+    .heading-3 {
+        font-size: 1.4rem;
+    }
+}
+
+
+
+
+
+
+
+
+/* Advertisement Section Styling */
+.advertisement {
+    display: flex;
+    justify-content: center; /* Center the section content */
+    align-items: center; /* Vertically align the content */
+    background-color: #f0f0f0; /* Light background for contrast */
+    padding: 20px;
+    width: 100%;
+}
+
+.advertisement-container {
+    display: grid; /* Use CSS Grid for the layout */
+    grid-template-columns: 1fr 1fr; /* Both columns take equal fractions */
+    gap: 20px; /* Space between columns */
+    max-width: 1200px; /* Limit the width for larger screens */
+    width: 100%;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* Ensure the images fill up the column evenly */
+    height: 100%; /* Make columns take equal height */
+}
+
+/* Glass Effect Wrapper */
+.glass-effect {
+    width: 100%; /* Full width of the container */
+    height: 100%; /* Full height of the container */
+    border-radius: 15px; /* Rounded corners for the glass effect */
+    padding: 10px; /* Inner padding */
+    background: rgba(255, 255, 255, 0.2); /* Semi-transparent background */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2); /* Glass shadow */
+    backdrop-filter: blur(10px); /* Create the blur effect */
+    -webkit-backdrop-filter: blur(10px); /* Safari support */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Optional border for the glass effect */
+    overflow: hidden; /* Clip the image inside the container */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Add smooth hover effect */
+}
+
+/* Advertisement Image */
+.advertisement-image {
+    width: 100%; /* Make the image take full container width */
+    height: auto; /* Maintain aspect ratio */
+    object-fit: cover; /* Ensure the image fills the container without distortion */
+    border-radius: 10px; /* Rounded corners */
+    display: block; /* Prevent extra spacing below the image */
+}
+
+/* Hover Effect for Glass */
+.glass-effect:hover {
+    transform: scale(1.05); /* Slight zoom-in */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3); /* Enhanced shadow */
+}
+
+/* Responsive Design for Tablets */
+@media (max-width: 992px) {
+    .advertisement-container {
+        grid-template-columns: 1fr; /* Stack the images in a single column */
+    }
+    .column {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        height: auto; /* Allow column height to adjust for stacked images */
+    }
+}
+
+/* Responsive Design for Phones */
+@media (max-width: 600px) {
+    .advertisement-container {
+        grid-template-columns: 1fr; /* Stack the images in a single column */
+    }
+    .column {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        height: auto; /* Allow column height to adjust for stacked images */
+    }
+}
+
+
+
+
+/* Section Styling */
+.new-arrivals {
+    padding: 30px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.new-arrivals h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Product Grid Layout */
+.products {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 products per row */
+    gap: 20px; /* Space between items */
+    max-width: 1500px;
+    margin: 0 auto; /* Center the grid */
+}
+
+/* Product Styling */
+.product {
+    text-align: center;
+}
+
+.product img {
+    width: 100%; /* Ensure the image spans its container */
+    height: 300px; /* Increased image height for larger display */
+    object-fit: cover; /* Ensures the image covers the area without distortion */
+    margin-bottom: 10px;
+    border-radius: 8px; /* Slightly rounded corners for a modern look */
+}
+
+.product h3 {
+    font-size: 1.5rem;
+    margin: 10px 0 5px;
+    color: #333;
+}
+
+.product p {
+    font-size: 1.2rem;
+    color: #f44336;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .products {
+        grid-template-columns: repeat(4, 1fr); /* 4 products per row */
+    }
+}
+
+@media (max-width: 992px) {
+    .products {
+        grid-template-columns: repeat(3, 1fr); /* 3 products per row */
+    }
+}
+
+@media (max-width: 768px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr); /* 2 products per row */
+    }
+}
+
+@media (max-width: 480px) {
+    .products {
+        grid-template-columns: 1fr; /* 1 product per row */
+    }
+}
+
+
+
+/* Section recently    Styling */
+.viewed-section {
+    padding: 40px 20px;
+    background-color: #f8f9fa; /* Light background for better contrast */
+    text-align: center;
+}
+
+.viewed-section h1 {  
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 30px;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+}
+
+/* Product Grid */
+.item-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); /* Dynamic grid layout */
+    gap: 20px; /* Space between items */
+    justify-items: center;
+}
+
+/* Individual Product Styling */
+.item {
+    text-align: center;
+    padding: 10px;
+}
+
+.item img {
+    width: 100%; /* Full width of the container */
+    height: 100%; /* Maintain aspect ratio */
+    max-height: 200px; /* Ensure images are uniformly sized */
+    object-fit: cover; /* Ensures the image looks clean and fits inside */
+    margin-bottom: 15px;
+}
+
+.item h3 {
+    font-size: 1.2rem;
+    margin: 10px 0 5px;
+    color: #333;
+    font-weight: 600;
+}
+
+.item p {
+    font-size: 1.1rem;
+    color: #ff6f61; /* Highlighted price color */
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .viewed-section h1 {
+        font-size: 2rem;
+    }
+
+    .item img {
+        max-height: 180px; /* Adjust image height for medium screens */
+    }
+
+    .item-grid {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .viewed-section h1 {
+        font-size: 1.8rem;
+    }
+
+    .item img {
+        max-height: 150px; /* Adjust image height for small screens */
+    }
+
+    .item-grid {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .viewed-section h1 {
+        font-size: 1.5rem;
+    }
+
+    .item img {
+        max-height: 120px; /* Adjust image height for extra small screens */
+    }
+
+    .item-grid {
+        gap: 8px;
+    }
+}
+
+
+
+
+
+
+
+/* <------------******popular products****----------------------> */
+.product-container {
+    text-align: center;
+    margin-bottom: 20px;
+    position: relative; /* For positioning the discount badge */
+}
+
+.product-container img {
+    width: 200px; /* Set a fixed size for all product images */
+    height: 200px;
+    object-fit: cover; /* Ensures the image fits nicely */
+    margin: 0 auto; /* Center the image */
+    border-radius: 8px; /* Optional: rounded corners for a modern look */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.discount-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #e63946; /* Discount badge color */
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    z-index: 10;
+}
+
+.product-heading {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+.product-price-text {
+    font-size: 1rem;
+    color: #555;
+}
+
+.discounted-price {
+    color: #e63946;
+    font-weight: bold;
+}
+
+.rating-stars {
+    color: #ffcc00;
+    font-size: 1rem;
+    margin-top: 5px;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .product-container img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .product-heading {
+        font-size: 1rem;
+    }
+    .product-price-text {
+        font-size: 0.9rem;
+    }
+    .rating-stars {
+        font-size: 0.9rem;
+    }
+}
+
+
+
+/* Marketplace News Section */
+.news-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* Ensures the card fills its container */
+}
+
+.news-card img {
+    width: 100%;
+    height: 200px; /* Fixed height for the image */
+    object-fit: cover; /* Ensure the image is properly cropped */
+    border-bottom: 1px solid #ddd;
+}
+
+.news-card .news-content {
+    padding: 15px;
+    flex-grow: 1; /* Allow the content to grow and fill the remaining space */
+}
+
+.news-card h4 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.news-card p {
+    font-size: 1rem;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.news-card a.btn {
+    background-color: #007bff;
+    color: #fff;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.news-card a.btn:hover {
+    background-color: #0056b3;
+}
+
+/* Hover effect for the news card */
+.news-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Ensure all cards are the same height */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.col-md-4 {
+    flex: 1 1 33.33%; /* Ensures equal width for all cards */
+    max-width: 33.33%;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+}
+
+@media (max-width: 767px) {
+    .col-md-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+
+
+
+.subscribe-section {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Image styling */
+.subscribe-image {
+    width: 100%;
+    height: 400px;
+    display: block;
+}
+
+/* Content overlay */
+.subscribe-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black background */
+    padding: 20px;
+    border-radius: 10px;
+    color: #fff;
+}
+
+/* Form styling */
+.subscribe-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.subscribe-form input[type="email"] {
+    padding: 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    width: 250px;
+    max-width: 100%;
+    outline: none;
+}
+
+.subscribe-form button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.subscribe-form button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive styling */
+@media (max-width: 768px) {
+    .subscribe-content {
+        padding: 15px;
+    }
+
+    .subscribe-form input[type="email"], 
+    .subscribe-form button {
+        font-size: 0.9rem;
+    }
+}
+
+
+/* Custom Slider Section */
+.custom-slider-section {
+    position: relative;
+    max-width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+/* Custom Slider Container */
+.custom-slider-container {
+    position: relative;
+}
+
+/* Hide all images by default */
+.custom-slider-images {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.custom-slider-images img {
+    width: 100vw; /* Each image takes full viewport width */
+    height: auto;
+    object-fit: cover;
+}
+
+/* Navigation Arrows */
+.custom-prev, .custom-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    font-size: 30px;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.custom-prev {
+    left: 10px;
+}
+
+.custom-next {
+    right: 10px;
+}
+
+/* Hide arrows on smaller screens */
+@media (max-width: 768px) {
+    .custom-prev, .custom-next {
+        font-size: 24px;
+        padding: 8px;
+    }
+}
+
+
+
+
+
+
+/* General Footer Styling */
+.footer {
+    background: linear-gradient(135deg, #CB9DF0, #F0C1E1); /* Light Peach to Mint Green Gradient */
+    color: #1c1b1b;
+    padding: 50px 0;
+    font-family: Arial, sans-serif;
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Soft shadow */
+}
+
+.footer h5 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footer ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer ul li {
+    margin: 8px 0;
+}
+
+.footer ul li a {
+    color: #1a1919;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.footer ul li a:hover {
+    color: #FF6347; /* Slightly darker orange */
+}
+
+.footer .social-media-links li a {
+    font-size: 20px;
+    margin-right: 15px;
+}
+
+.footer .social-media-links li a:hover {
+    color: #FF6347; /* Hover color */
+}
+
+.footer .form-control {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 10px;
+}
+
+.footer .btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #FF6347; /* Darker orange button */
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.footer .btn:hover {
+    background-color: #FF4500; /* Darker orange on hover */
+}
+
+.footer .row {
+    margin: 0;
+}
+
+.footer .col {
+    margin-bottom: 30px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 992px) {
+    .footer .col-md-3 {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .footer h5 {
+        font-size: 16px;
+    }
+
+    .footer ul li a {
+        font-size: 14px;
+    }
+
+    .footer .form-control {
+        padding: 8px;
+    }
+
+    .footer .btn {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .footer {
+        padding: 40px 15px;
+    }
+
+    .footer h5 {
+        font-size: 14px;
+    }
+
+    .footer ul li a {
+        font-size: 12px;
+    }
+
+    .footer .btn {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+
+
+
+/* <--------------*********Winter-collection****************--------------> */
+
+/* Trending Accessories this Season */
+.trending-section {
+    padding: 60px; /* Increased padding for a larger section */
+    text-align: center;
+}
+
+.trending-section h2 {
+    font-size: 26px; /* Slightly larger font size */
+    font-weight: bold;
+    margin-bottom: 30px; /* Increased spacing below the heading */
+}
+
+.trending-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px; /* Increased gap between the cards */
+    justify-content: center;
+}
+
+.img-box {
+    width: 100%;
+    height: 200px; /* Increased height */
+    overflow: hidden;
+    margin-bottom: 20px; /* More spacing below the image */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-box img {
+    width: 200px; /* Larger size of circular image */
+    height: 200px; /* Larger size of circular image */
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #ddd; /* Thicker border for emphasis */
+    padding: 4px; /* Adjusted padding for proportion */
+}
+
+.item-title {
+    font-size: 18px; /* Larger font size */
+    font-weight: 600;
+    color: #333;
+    margin-top: 10px;
+    text-transform: capitalize;
+}
+
+@media screen and (max-width: 768px) {
+    .trend-card {
+        width: 160px; /* Slightly larger width for smaller screens */
+    }
+
+    .img-box {
+        height: 120px; /* Adjusted height */
+    }
+
+    .img-box img {
+        width: 100px; /* Larger size for smaller screens */
+        height: 100px;
+    }
+
+    .item-title {
+        font-size: 16px; /* Larger font size for responsiveness */
+    }
+}
+
+/* Styling for the section and image gallery container */
+.image-gallery {
+    display: flex;
+    justify-content: space-between; /* Distributes images evenly */
+    align-items: center;
+    flex-wrap: wrap; /* Ensures wrapping if needed */
+    gap: 2px; /* Reduces the gap between images */
+    width: 100%; /* Takes full width of the screen */
+    margin: 0 auto; /* Centers the gallery horizontally */
+}
+
+/* Styling for each image */
+.image-gallery img {
+    width: calc(25% - 2px); /* Each column takes up 25% width minus gap */
+    height: 250px; /* Fixes the height of the images */
+    object-fit: cover; /* Ensures images cover the space without distortion */
+    border-radius: 8px; /* Optional: Rounded corners */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for aesthetics */
+}
+
+/* Ensures responsiveness for smaller screens */
+@media (max-width: 768px) {
+    .image-gallery img {
+        width: calc(50% - 2px); /* 2 images per row on smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .image-gallery img {
+        width: calc(100% - 2px); /* 1 image per row on very small screens */
+    }
+}
+
+
+
+
+
+/* <------******puffer section start****----------> */
+.product-img {
+    width: 100%;
+    height: 250px; /* Ensures all images have equal height */
+    object-fit: cover; /* Crops images proportionally */
+}
+
+@media (max-width: 768px) {
+    .product-img {
+        height: 200px;
+    }
+}
+
+@media (max-width: 576px) {
+    .product-img {
+        height: 150px;
+    }
+}
+
+.head,
+footer {
+    width: 100%;
+}
+
+
+/* <------******puffer section start details****----------> */
+.product-large-img {
+    width: 400px;
+    height: auto;
+
+
+}
+.size-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.size-box {
+    padding: 10px 20px;
+    border: 2px solid #ccc;
+    cursor: pointer;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.size-box:hover {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+.size-box.selected {
+    background-color: #28a745;
+    color: white;
+    border-color: #28a745;
+}
+/* Rating Stars Style */
+.rating-stars i {
+    color: #ffc107; /* Gold color for filled stars */
+    cursor: pointer;
+    font-size: 1.5rem;
+    margin-right: 5px;
+}
+
+.rating-stars i.far {
+    color: #e0e0e0; /* Light gray color for empty stars */
+}
+
+.rating-stars i:hover {
+    color: #ffca2c; /* Highlight color when hovering */
+}
+
+
+
+/* Similar Products Section */
+.similar-product-card {
+    background-color: #f8f9fa;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.similar-product-card img {
+    max-width: 100%;
+    height: 250px;
+    object-fit: cover; /* Ensures the image maintains aspect ratio and fills the container */
+    border-radius: 8px;
+}
+
+.similar-product-title {
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin: 10px 0;
+}
+
+.similar-product-card p {
+    font-size: 1rem;
+    color: #333;
+}
+
+.similar-product-btn {
+    margin-top: 10px;
+    font-size: 1rem;
+}
+
+/* Title and Row Styling */
+.similar-products-title {
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.similar-products-row {
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.similar-product-item {
+    flex: 1;
+}
+
+/* <------*******************contact pafe*****************-----------------------> */
+/* Contact Us Section */
+.contact-us {
+    padding: 60px 0;
+    background-color: #fff;
+    margin-top: 20px;
+}
+
+.contact-us h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.contact-us .form-control {
+    border-radius: 30px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.contact-us button {
+    border-radius: 30px;
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: #fff;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.contact-us button:hover {
+    background-color: #2980b9;
+}
+
+/* Contact Info Styling */
+.contact-us .col-md-6 {
+    padding: 20px;
+}
+
+.contact-us .col-md-6 h4 {
+    margin-bottom: 20px;
+}
+
+.contact-us .col-md-6 ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.contact-us .col-md-6 ul li {
+    font-size: 1rem;
+    color: #2c3e50;
+}
+
+.contact-us .col-md-6 ul li i {
+    margin-right: 10px;
+    color: #3498db;
+}
+
+.map-container iframe {
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
